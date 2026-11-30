@@ -10,7 +10,7 @@ body {
 .title {margin:5px; font-size: medium}
 .info {font-size: large; background-color: #1b1b1ba4; border:solid antiquewhite 1px; padding:5px; max-width:50%}
 .tactics {flex-direction:column; gap:12px; margin-top: 15px;}
-.taxrow {display:flex; align-items: center; gap:10px; flex-wrap: wrap;}
+.taxrow {display:flex; align-items: center; gap:10px; flex-wrap: wrap; margin:5px}
 .taxlabel {color:#9a8c78; font-size: 14px;}
 .tactics-tags {display:flex; gap: 8px; flex-wrap: wrap;}
 .tag {padding:4px 10px; font-size: 13px; border: 1px solid;}
