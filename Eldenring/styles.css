@@ -1,0 +1,18 @@
+body {
+    background-color: #0a0908;
+    color:antiquewhite
+}
+.red{color:red; font-style: italic; font-weight: 100}
+.row {display:flex; gap:15px;}
+.Photoplace {position: relative;}
+.Place {position: absolute; bottom:0px; left:5px; color:white}
+.name {padding-bottom: 0%; margin:5px }
+.title {margin:5px; font-size: medium}
+.info {font-size: large; background-color: #1b1b1ba4; border:solid antiquewhite 1px; padding:5px; max-width:50%}
+.tactics {flex-direction:column; gap:12px; margin-top: 15px;}
+.taxrow {display:flex; align-items: center; gap:10px; flex-wrap: wrap;}
+.taxlabel {color:#9a8c78; font-size: 14px;}
+.tactics-tags {display:flex; gap: 8px; flex-wrap: wrap;}
+.tag {padding:4px 10px; font-size: 13px; border: 1px solid;}
+.tag-weakness{background-color: #2a1111; color: #c8a365; border-color: #7a2626;}
+.tag-resist {background-color: #241e16; color: #c8a365; border-color: #6e5633;}
